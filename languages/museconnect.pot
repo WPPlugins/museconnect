@@ -1,0 +1,1470 @@
+# Copyright (C) 2026 Carenet Solutions Limited
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MuseConnect 0.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/museconnect\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T07:15:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: museconnect\n"
+
+#. Plugin Name of the plugin
+#: museconnect.php
+#: includes/admin/class-settings-page.php:28
+msgid "MuseConnect"
+msgstr ""
+
+#. Description of the plugin
+#: museconnect.php
+msgid "Makes a WooCommerce store discoverable and purchasable by AI shopping agents via the Universal Commerce Protocol (UCP)."
+msgstr ""
+
+#. Author of the plugin
+#: museconnect.php
+msgid "Carenet Solutions Limited"
+msgstr ""
+
+#. Author URI of the plugin
+#: museconnect.php
+msgid "https://carenetsolutions.co.uk/"
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:218
+msgid "ACP is not enabled on this store."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:227
+msgid "Invalid or missing Authorization bearer token."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:236
+#: includes/checkout/class-checkout-controller.php:235
+#: includes/checkout/class-status-lifecycle.php:424
+msgid "This agent is not allowed to use this store."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:470
+msgid "This checkout session cannot be canceled."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1147
+#: includes/checkout/class-checkout-controller.php:945
+msgid "This checkout session has expired."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1295
+msgid "Idempotency-Key header is required."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1352
+#: includes/checkout/class-session-limiter.php:227
+msgid "Too many open checkouts. Try again later."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1375
+#: includes/checkout/class-checkout-controller.php:1227
+msgid "Request body must be application/json."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1387
+#: includes/catalog/class-catalog-controller.php:147
+#: includes/catalog/class-catalog-controller.php:195
+#: includes/checkout/class-checkout-controller.php:1239
+#: includes/checkout/class-checkout-controller.php:1252
+msgid "Request body must be a JSON object."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1416
+#: includes/checkout/class-checkout-controller.php:1309
+msgid "Checkout session not found."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1428
+msgid "The request could not be processed."
+msgstr ""
+
+#: includes/acp/class-acp-controller.php:1442
+#: includes/checkout/class-checkout-controller.php:1358
+msgid "The checkout could not be saved. Try again."
+msgstr ""
+
+#: includes/acp/class-acp-serializer.php:149
+msgid "API-Version header is required."
+msgstr ""
+
+#. translators: %s: API-Version header value
+#: includes/acp/class-acp-serializer.php:160
+#, php-format
+msgid "API version '%s' is not supported"
+msgstr ""
+
+#: includes/admin/class-admin.php:186
+msgid "MuseConnect: its database tables could not be created, so agent checkouts will not work. Ask your host to check that the database user can create tables, then deactivate and reactivate MuseConnect. It also retries automatically once an hour."
+msgstr ""
+
+#. translators: %s: link to the permalinks settings screen.
+#: includes/admin/class-admin.php:196
+#, php-format
+msgid "MuseConnect: your permalinks are set to Plain, so /.well-known/ucp and /ucp-checkout/ return 404. AI agents cannot discover this store, and shoppers cannot finish a handed-off checkout. Change them under %s."
+msgstr ""
+
+#: includes/admin/class-admin.php:197
+msgid "Settings → Permalinks"
+msgstr ""
+
+#: includes/admin/class-admin.php:206
+msgid "MuseConnect: exclude /.well-known/ucp, /ucp-checkout/, the cart, and the checkout page from any page cache or CDN. A cached copy can drop the cart or store a checkout link."
+msgstr ""
+
+#: includes/admin/class-admin.php:214
+msgid "MuseConnect: UCP requires HTTPS, but this site is not served over https. Agents will not be able to use this store."
+msgstr ""
+
+#: includes/admin/class-admin.php:222
+msgid "MuseConnect: autonomous checkout is selected but no payment bridge is active, so every checkout will be escalated to a human."
+msgstr ""
+
+#. translators: %s: link to signature settings.
+#: includes/admin/class-admin.php:232
+#, php-format
+msgid "MuseConnect: signature verification is in log-only mode. Switch to strict under %s once agent signatures verify."
+msgstr ""
+
+#: includes/admin/class-admin.php:233
+msgid "MuseConnect settings"
+msgstr ""
+
+#. translators: 1: number of sessions, 2: link to the reconcile list.
+#: includes/admin/class-admin.php:245
+#, php-format
+msgid "MuseConnect: %1$d checkout session needs reconciling. %2$s"
+msgid_plural "MuseConnect: %1$d checkout sessions need reconciling. %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-admin.php:247
+msgid "Review them"
+msgstr ""
+
+#: includes/admin/class-admin.php:295
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/admin/class-admin.php:308
+msgid "Unknown notice."
+msgstr ""
+
+#: includes/admin/class-merchant-alerts.php:150
+#: includes/admin/class-merchant-alerts.php:151
+msgid "none"
+msgstr ""
+
+#: includes/admin/class-merchant-alerts.php:154
+msgid "Merchant alerts"
+msgstr ""
+
+#. translators: 1: stuck session count, 2: cleanup-failure order ids or "none", 3: duplicate-payment order ids or "none".
+#: includes/admin/class-merchant-alerts.php:157
+#, php-format
+msgid "%1$d stuck sessions. Cleanup-failure orders: %2$s. Duplicate payments: %3$s."
+msgstr ""
+
+#. translators: 1: unconfirmed payment count, 2: cleanup-failure count, 3: duplicate storefront payment count.
+#: includes/admin/class-merchant-alerts.php:197
+#, php-format
+msgid "MuseConnect: %1$d payments could not be confirmed, %2$d orders could not be cleaned up, and %3$d storefront payments arrived after checkout was already taken."
+msgstr ""
+
+#. translators: %s: alert type.
+#: includes/admin/class-merchant-alerts.php:248
+#, php-format
+msgid "MuseConnect alert: %s"
+msgstr ""
+
+#: includes/admin/class-merchant-alerts.php:251
+msgid "A checkout may have taken payment without a confirmed saved order. Review MuseConnect alerts in WooCommerce admin before charging again."
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:45
+#: includes/admin/class-reconcile-action.php:92
+msgid "Order"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:46
+msgid "Date"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:47
+msgid "Agent"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:48
+#: includes/admin/class-reconcile-action.php:92
+msgid "Session"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:49
+msgid "Items"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:50
+msgid "Total"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:51
+#: includes/admin/class-reconcile-action.php:92
+#: includes/admin/class-settings-page.php:41
+#: includes/admin/class-settings-page.php:72
+#: includes/privacy/class-personal-data.php:124
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:52
+msgid "Charge outcome"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:53
+msgid "Signature"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:69
+msgid "All"
+msgstr ""
+
+#: includes/admin/class-order-log-table.php:127
+msgid "No orders have been placed through AI agents yet."
+msgstr ""
+
+#: includes/admin/class-product-visibility.php:59
+msgid "Hide from AI agents"
+msgstr ""
+
+#: includes/admin/class-product-visibility.php:60
+msgid "Do not expose this product through the MuseConnect catalog."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:86
+msgid "No checkout sessions need reconciling."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:90
+msgid "Check the payment in your gateway dashboard first. These buttons only record the outcome in MuseConnect; they never charge or refund anything."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:92
+msgid "Order status"
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:92
+msgid "Last updated (UTC)"
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:92
+#: includes/admin/class-settings-page.php:411
+msgid "Action"
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:114
+msgid "Mark completed"
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:115
+msgid "Release to incomplete"
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:162
+msgid "You do not have permission to do this."
+msgstr ""
+
+#. translators: %s: admin user login.
+#: includes/admin/class-reconcile-action.php:227
+#, php-format
+msgid "MuseConnect: %s reconciled the checkout session as completed after checking the gateway. No payment action was taken."
+msgstr ""
+
+#. translators: %s: admin user login.
+#: includes/admin/class-reconcile-action.php:234
+#, php-format
+msgid "MuseConnect: %s released the checkout session to incomplete after checking the gateway."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:260
+msgid "Checkout session reconciled."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:263
+msgid "The session was changed by another request. Nothing was changed; review it and try again."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:266
+msgid "The linked order is paid. Nothing was changed; use Mark completed instead."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:269
+msgid "The linked order is not paid in WooCommerce. Mark the order paid in WooCommerce first; Get Checkout then settles the session. Nothing was changed."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:272
+msgid "The linked order is cancelled, refunded or failed, so it cannot be marked completed. Nothing was changed."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:275
+msgid "The session was updated but the order could not be updated. Check the order manually."
+msgstr ""
+
+#: includes/admin/class-reconcile-action.php:278
+msgid "The session could not be reconciled."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:39
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:40
+#: includes/admin/class-settings-page.php:65
+msgid "AI orders"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:148
+msgid "ACP API key must be at least 32 characters."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:161
+msgid "MuseConnect settings saved."
+msgstr ""
+
+#. translators: %s: newly generated ACP API key (shown once).
+#: includes/admin/class-settings-page.php:169
+#, php-format
+msgid "ACP API key (copy now; it will not be shown again): %s"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:176
+msgid "ACP API key revoked. ACP routes will return 401 until a new key is generated."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:369
+msgid "Privacy policy URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:370
+msgid "Terms of service URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:371
+msgid "Refund policy URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:372
+msgid "Shipping policy URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:375
+msgid "Business details"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:378
+msgid "Business name"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:382
+msgid "Support email"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:393
+msgid "Agent rules"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:394
+msgid "Rules are checked top to bottom and the first match applies. Match is an agent profile URL or * for any agent. Allow rules need a verified signature. Cap applies to the grand total and is only used for Limit or Always hand off. Leave Match empty to remove a row. To refuse all spending, use Block — a cap of 0 is ignored."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:405
+msgid "An Allow rule is saved, but Signature verification is not Strict. Allow only applies when a request carries a verified signature, so this rule is inert until Strict mode is on and agents can prove their identity."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:410
+msgid "Match (profile URL or *)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:412
+msgid "Order cap (store currency)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:420
+msgid "Allow (verified only)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:421
+msgid "Block"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:422
+msgid "Always hand off to a human"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:423
+msgid "Limit order total"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:444
+msgid "Checkout"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:447
+msgid "Payment method"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:450
+msgid "None (always hand off to a human)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:461
+msgid "Only enabled WooCommerce gateways that MuseConnect has a payment bridge for are listed."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:466
+msgid "Handler name"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:467
+msgid "Handler id"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:468
+msgid "Handler version"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:469
+msgid "Handler spec URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:470
+msgid "Handler schema URL"
+msgstr ""
+
+#. translators: %s: payment method name, e.g. Stripe.
+#: includes/admin/class-settings-page.php:492
+#, php-format
+msgid "Autonomous checkout advertises a %s handler only after all five fields are set. Spec and schema must be https URLs. The handler name is a reverse-DNS key such as com.example.pay. Leave them empty to keep handing payment to the store."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:500
+msgid "Show more"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:501
+msgid "Show less"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:504
+msgid "Handler name: reverse-DNS key for the handler, e.g. com.example.pay."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:505
+msgid "Handler id: the identifier agents send back as payment.instruments[].handler_id. Only instruments with a matching id are charged."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:506
+msgid "Handler version: the version of your handler declaration."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:507
+msgid "Handler spec URL: an https link to the handler specification."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:508
+msgid "Handler schema URL: an https link to the handler JSON schema."
+msgstr ""
+
+#. translators: %s: payment method name, e.g. Stripe.
+#: includes/admin/class-settings-page.php:514
+#, php-format
+msgid "All five fields must be set before the %s handler is advertised. If any is empty, payment stays with the store and the buyer is handed off to a human."
+msgstr ""
+
+#. translators: %s: payment method name, e.g. Stripe.
+#: includes/admin/class-settings-page.php:525
+#, php-format
+msgid "These fields matter only when Payment method is set to %s and Confirmation mode is Autonomous."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:536
+#: includes/admin/class-status-check.php:99
+msgid "Confirmation mode"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:538
+msgid "Human confirms (recommended): the agent hands the buyer to the store to pay."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:539
+msgid "Autonomous: the agent can charge the configured payment method without a human."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:540
+msgid "Autonomous checkout is saved only when Signature verification is Strict."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:541
+msgid "Warning: autonomous checkout charges customers without a human reviewing the order. This increases your exposure to chargebacks and refund requests. Enable it only if you accept that risk."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:545
+msgid "Session lifetime (minutes)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:549
+msgid "Signature verification"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:552
+#: includes/admin/class-status-check.php:107
+msgid "Log only"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:553
+#: includes/admin/class-status-check.php:107
+msgid "Strict"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:555
+msgid "Log only records pass or fail on the checkout and the order. Strict rejects unsigned checkout changes with HTTP 401. Reading a checkout stays open."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:563
+msgid "Remote key fetch"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:567
+msgid "Allow this store to fetch agent public keys over HTTPS when verifying request signatures (and AP2 key material). Off by default. No buyer data is sent; only the key URL from the request is contacted."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:572
+msgid "Uninstall"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:573
+msgid "Delete MuseConnect sessions, idempotency keys, and settings when the plugin is deleted. WooCommerce orders and their MuseConnect order meta are kept."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:577
+msgid "AP2 mandates"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:578
+msgid "Optional UCP extension (dev.ucp.common.payment.ap2_mandate). Off by default. When enabled, new UCP checkout sessions are security-locked: responses include merchant authorization and Complete requires a checkout mandate. ACP is unaffected."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:581
+msgid "Enable AP2"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:583
+msgid "Advertise AP2 in the UCP manifest and lock new UCP checkout sessions"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:587
+msgid "Require AP2"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:589
+msgid "Refuse Complete on sessions that are not AP2-locked (stricter)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:593
+msgid "Merchant key id (kid)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:596
+msgid "kid placed in the merchant_authorization JWS header. Must match a public key you publish via museconnect_signing_keys."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:600
+msgid "Clock skew (seconds)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:603
+msgid "Allowed skew when checking mandate exp (0–300, default 60)."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:607
+msgid "Readiness"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:610
+msgid "MUSECONNECT_AP2_PRIVATE_JWK is set in wp-config."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:612
+msgid "Define MUSECONNECT_AP2_PRIVATE_JWK in wp-config.php as a JSON JWK string (ES256/ES384/ES512). This AP2 private key is read only from wp-config.php; it is not stored in the database and never appears in the manifest."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:618
+msgid "ACP (Agentic Commerce Protocol)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:619
+msgid "Lets ACP agents (for example ChatGPT checkout) buy through the same checkout logic as UCP. Checkout only — product feed, cart, orders, and delegate_payment are not implemented. ChatGPT checkout also requires OpenAI merchant approval outside this plugin. Supported API-Version: 2026-04-17."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:622
+msgid "Agent identity URL"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:625
+msgid "Profile URL used for Agent rules matching when an ACP bearer token authenticates. Allow rules can match this identity because bearer auth is treated as verified."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:629
+msgid "API key"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:632
+msgid "A key is configured (stored as a hash). Generate a new key to rotate, or revoke to disable ACP."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:634
+msgid "No key configured — ACP routes return 401 until you generate one."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:637
+msgid "Generate new API key"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:640
+msgid "Revoke API key (disable ACP)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:643
+msgid "Or set a key (optional)"
+msgstr ""
+
+#. translators: %s: REST base path
+#: includes/admin/class-settings-page.php:651
+#, php-format
+msgid "Send Authorization: Bearer <key> and API-Version: 2026-04-17 to %s. Idempotency-Key is required on every POST."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:661
+msgid "Catalog"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:664
+msgid "Out-of-stock products"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:665
+msgid "Hide out-of-stock products from agent search"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:668
+msgid "Excluded categories"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:675
+msgid "Products in these categories are invisible to AI agents."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:696
+msgid "Remote key fetch is off, so agent keys can't be downloaded and signed UCP checkout changes will be rejected with 401. Turn on Remote key fetch below, or switch back to Log only."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:699
+msgid "No agent key has been fetched yet. Signed UCP checkout changes are rejected with 401 until an agent presents a key this store can download."
+msgstr ""
+
+#: includes/admin/class-status-check.php:36
+msgid "Manifest"
+msgstr ""
+
+#: includes/admin/class-status-check.php:39
+msgid "The manifest could not be built."
+msgstr ""
+
+#. translators: %s: UCP version.
+#: includes/admin/class-status-check.php:41
+#, php-format
+msgid "Builds correctly (UCP %s)."
+msgstr ""
+
+#: includes/admin/class-status-check.php:45
+msgid "Database tables"
+msgstr ""
+
+#: includes/admin/class-status-check.php:48
+msgid "Created and up to date."
+msgstr ""
+
+#: includes/admin/class-status-check.php:49
+msgid "Missing or out of date. Agent checkouts will fail until they are created. Deactivate and reactivate MuseConnect, or ask your host whether the database user can create tables."
+msgstr ""
+
+#: includes/admin/class-status-check.php:57
+msgid "Capabilities"
+msgstr ""
+
+#: includes/admin/class-status-check.php:59
+msgid "No capabilities are advertised."
+msgstr ""
+
+#: includes/admin/class-status-check.php:64
+msgid "Payment bridge"
+msgstr ""
+
+#. translators: %s: bridge id.
+#: includes/admin/class-status-check.php:68
+#, php-format
+msgid "Active: %s"
+msgstr ""
+
+#: includes/admin/class-status-check.php:69
+msgid "No active bridge; checkouts are handed off to a human."
+msgstr ""
+
+#. translators: %s: payment method name, e.g. Stripe.
+#: includes/admin/class-status-check.php:79
+#, php-format
+msgid "%s gateway"
+msgstr ""
+
+#: includes/admin/class-status-check.php:91
+msgid "Advertised payment handlers"
+msgstr ""
+
+#: includes/admin/class-status-check.php:94
+msgid "None advertised (expected in human-confirms mode or without a bridge)."
+msgstr ""
+
+#: includes/admin/class-status-check.php:101
+msgid "Autonomous"
+msgstr ""
+
+#: includes/admin/class-status-check.php:101
+msgid "Human confirms"
+msgstr ""
+
+#: includes/admin/class-status-check.php:105
+msgid "Signature mode"
+msgstr ""
+
+#: includes/admin/class-status-check.php:116
+msgid "Sessions needing reconcile"
+msgstr ""
+
+#. translators: %s: payment method name, e.g. Stripe.
+#: includes/admin/class-status-check.php:134
+#, php-format
+msgid "%s handler"
+msgstr ""
+
+#: includes/admin/class-status-check.php:140
+msgid "In-chat charge is off until autonomous mode is selected."
+msgstr ""
+
+#. translators: %s: comma-separated handler field names.
+#: includes/admin/class-status-check.php:149
+#, php-format
+msgid "Autonomous checkout cannot charge in chat until these handler fields are set: %s."
+msgstr ""
+
+#. translators: %s: payment method name, e.g. Stripe.
+#: includes/admin/class-status-check.php:155
+#, php-format
+msgid "The %s handler declaration is complete."
+msgstr ""
+
+#: includes/admin/class-status-check.php:197
+msgid "Discovery endpoint"
+msgstr ""
+
+#: includes/admin/class-status-check.php:216
+msgid "Reachable and returns JSON."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/admin/class-status-check.php:220
+#, php-format
+msgid "Unexpected response (HTTP %d). Check permalinks and HTTPS."
+msgstr ""
+
+#: includes/admin/class-status-check.php:242
+msgid "Checkout handoff"
+msgstr ""
+
+#: includes/admin/class-status-check.php:244
+msgid "GET /ucp-checkout/{id} rebuilds an empty cart and redirects to checkout. A cart that already has items asks the shopper to continue first. Exclude /.well-known/ucp, /ucp-checkout/, the cart, and checkout from page caches."
+msgstr ""
+
+#: includes/admin/class-status-check.php:259
+msgid "Cart page"
+msgstr ""
+
+#: includes/admin/class-status-check.php:263
+msgid "Set a published cart page that contains the cart shortcode or cart block."
+msgstr ""
+
+#: includes/admin/class-status-check.php:266
+msgid "Checkout page"
+msgstr ""
+
+#: includes/admin/class-status-check.php:270
+msgid "Set a published checkout page that contains the checkout shortcode or checkout block."
+msgstr ""
+
+#: includes/admin/class-status-check.php:274
+msgid "Page cache"
+msgstr ""
+
+#: includes/admin/class-status-check.php:277
+msgid "No known cache plugin is active."
+msgstr ""
+
+#: includes/admin/class-status-check.php:278
+msgid "A cache plugin is active. Exclude the cart, checkout, /.well-known/ucp, and /ucp-checkout/ from it."
+msgstr ""
+
+#: includes/admin/class-status-check.php:281
+msgid "Captcha or bot blocker"
+msgstr ""
+
+#: includes/admin/class-status-check.php:284
+msgid "No known captcha or bot-blocker plugin is active."
+msgstr ""
+
+#: includes/admin/class-status-check.php:285
+msgid "Manual check: a captcha or bot-blocker plugin is active and can stop AI shopping agents in the browser."
+msgstr ""
+
+#: includes/admin/class-status-check.php:367
+msgid "Guest checkout"
+msgstr ""
+
+#: includes/admin/class-status-check.php:370
+msgid "Guests can check out."
+msgstr ""
+
+#: includes/admin/class-status-check.php:371
+msgid "Turn on WooCommerce guest checkout so a shopper is not forced to create an account."
+msgstr ""
+
+#: includes/admin/class-status-check.php:389
+msgid "Published and contains the cart or checkout UI."
+msgstr ""
+
+#: includes/admin/class-status-check.php:400
+msgid "HTTPS"
+msgstr ""
+
+#: includes/admin/class-status-check.php:403
+msgid "The site URL uses https."
+msgstr ""
+
+#: includes/admin/class-status-check.php:404
+msgid "Serve the site over https. UCP and browser checkout both expect it."
+msgstr ""
+
+#: includes/admin/class-status-check.php:449
+#: includes/admin/class-status-check.php:452
+msgid "Product images"
+msgstr ""
+
+#: includes/admin/class-status-check.php:449
+msgid "No published products to sample."
+msgstr ""
+
+#. translators: 1: products missing an image, 2: sample size.
+#: includes/admin/class-status-check.php:456
+#, php-format
+msgid "%1$d of %2$d sampled published products have no image. Add images so AI shopping agents can show them."
+msgstr ""
+
+#. translators: %d: sample size.
+#: includes/admin/class-status-check.php:458
+#, php-format
+msgid "All %d sampled published products have an image."
+msgstr ""
+
+#: includes/admin/class-status-check.php:472
+msgid "Stock visibility"
+msgstr ""
+
+#: includes/admin/class-status-check.php:475
+msgid "WooCommerce hides out-of-stock items in the shop, but agent search can still list them. Turn on \"Hide out-of-stock products from agent search\"."
+msgstr ""
+
+#: includes/admin/class-status-check.php:476
+msgid "Storefront stock hiding and agent search agree."
+msgstr ""
+
+#: includes/admin/class-status-check.php:486
+msgid "Signature keys"
+msgstr ""
+
+#: includes/admin/class-status-check.php:491
+msgid "Remote key fetch is on; agent keys can be downloaded."
+msgstr ""
+
+#: includes/admin/class-status-check.php:496
+msgid "signed UCP checkout changes will be rejected with 401 in Strict mode"
+msgstr ""
+
+#: includes/admin/class-status-check.php:499
+msgid "AP2 mandates will fail verification once cached keys expire"
+msgstr ""
+
+#: includes/admin/class-status-check.php:502
+msgid "Remote key fetch is off. Nothing that is turned on needs it."
+msgstr ""
+
+#. translators: %s: what fails while remote key fetch is off.
+#: includes/admin/class-status-check.php:510
+#, php-format
+msgid "Remote key fetch is off, so agent keys can't be downloaded: %s. Turn it on in MuseConnect settings."
+msgstr ""
+
+#: includes/admin/class-status-check.php:522
+msgid "Last successful agent checkout"
+msgstr ""
+
+#: includes/admin/class-status-check.php:533
+msgid "None yet."
+msgstr ""
+
+#. translators: 1: order number, 2: date.
+#: includes/admin/class-status-check.php:540
+#, php-format
+msgid "Order #%1$s on %2$s"
+msgstr ""
+
+#. translators: %s: product id
+#: includes/catalog/class-catalog-controller.php:242
+#, php-format
+msgid "Product not found: %s"
+msgstr ""
+
+#: includes/catalog/class-catalog-query.php:76
+#: includes/catalog/class-catalog-query.php:80
+msgid "Search requires a query or a recognized filter."
+msgstr ""
+
+#: includes/catalog/class-catalog-query.php:279
+msgid "Product id is required."
+msgstr ""
+
+#: includes/catalog/class-catalog-query.php:367
+#: includes/catalog/class-catalog-query.php:383
+msgid "At least one product id is required."
+msgstr ""
+
+#: includes/catalog/class-catalog-query.php:386
+msgid "Lookup accepts at most 50 ids."
+msgstr ""
+
+#: includes/catalog/class-catalog-query.php:489
+msgid "Pagination limit must be at least 1."
+msgstr ""
+
+#: includes/catalog/class-catalog-query.php:506
+#: includes/catalog/class-catalog-query.php:514
+msgid "Pagination cursor is invalid."
+msgstr ""
+
+#. translators: 1: requested currency code, 2: store currency code
+#: includes/catalog/class-catalog-query.php:769
+#, php-format
+msgid "Price filter ignored because %1$s cannot be converted to %2$s."
+msgstr ""
+
+#: includes/catalog/class-catalog-rate-limiter.php:115
+msgid "Too many catalog requests. Try again later."
+msgstr ""
+
+#: includes/checkout/class-charge-orchestrator.php:187
+msgid "Draft order could not be deleted after a failed UCP checkout."
+msgstr ""
+
+#: includes/checkout/class-charge-orchestrator.php:197
+msgid "UCP checkout could not delete or cancel this draft order. Review and remove it manually."
+msgstr ""
+
+#: includes/checkout/class-charge-orchestrator.php:235
+msgid "Paid by an AI agent through the payment bridge."
+msgstr ""
+
+#. translators: %s: machine code from the payment bridge
+#: includes/checkout/class-charge-orchestrator.php:370
+#, php-format
+msgid "Payment state could not be confirmed (%s). Check the gateway before taking any action; the charge was not retried."
+msgstr ""
+
+#: includes/checkout/class-charge-orchestrator.php:407
+msgid "The payment needs buyer authentication. The order is kept for the merchant; the buyer continues on the store."
+msgstr ""
+
+#. translators: %s: gateway payment reference such as a PaymentIntent id
+#: includes/checkout/class-charge-orchestrator.php:413
+#, php-format
+msgid "Awaiting buyer action on payment reference %s"
+msgstr ""
+
+#: includes/checkout/class-charge-orchestrator.php:423
+msgid "Payment awaits buyer authentication."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:218
+msgid "The request signature is missing."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:219
+msgid "The request signature is invalid."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:659
+msgid "Complete Checkout requires an Idempotency-Key header."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:1042
+#: includes/checkout/class-checkout-controller.php:1120
+msgid "Merchant authorization could not be produced for this AP2 checkout. Complete payment in the browser."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:1094
+msgid "AP2 mandates are required by this store, but this checkout session is not AP2-locked."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:1107
+msgid "AP2 was negotiated for this checkout; ap2.checkout_mandate is required to complete."
+msgstr ""
+
+#: includes/checkout/class-checkout-controller.php:1137
+msgid "The checkout mandate could not be verified."
+msgstr ""
+
+#: includes/checkout/class-checkout-service.php:256
+msgid "Raw card details are not accepted. Send an opaque payment instrument only."
+msgstr ""
+
+#. translators: %d: number of discarded payment instruments
+#: includes/checkout/class-checkout-service.php:275
+#, php-format
+msgid "%d payment instrument was ignored because it is invalid or over the limit of 10. Check id, handler_id, type and credential."
+msgid_plural "%d payment instruments were ignored because they are invalid or over the limit of 10. Check id, handler_id, type and credential."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/checkout/class-checkout-service.php:303
+msgid "At least one line item is required."
+msgstr ""
+
+#. translators: %d: maximum number of line items
+#: includes/checkout/class-checkout-service.php:330
+#, php-format
+msgid "At most %d line items are allowed per checkout request."
+msgstr ""
+
+#. translators: %s: catalog item id
+#: includes/checkout/class-checkout-service.php:386
+#, php-format
+msgid "Item is not available: %s"
+msgstr ""
+
+#. translators: %s: catalog item id
+#: includes/checkout/class-checkout-service.php:401
+#, php-format
+msgid "Item is out of stock: %s"
+msgstr ""
+
+#: includes/checkout/class-checkout-service.php:455
+msgid "Quantity must be at least 1."
+msgstr ""
+
+#: includes/checkout/class-checkout-service.php:460
+msgid "Quantity is required."
+msgstr ""
+
+#: includes/checkout/class-checkout-service.php:469
+msgid "Quantity is too large."
+msgstr ""
+
+#: includes/checkout/class-checkout-service.php:531
+msgid "Item could not be added at the requested quantity."
+msgstr ""
+
+#: includes/checkout/class-checkout-service.php:584
+msgid "Unavailable"
+msgstr ""
+
+#. translators: 1: checkout session id, 2: UCP-Agent header value
+#: includes/checkout/class-checkout-to-order.php:391
+#: includes/checkout/class-handoff-controller.php:819
+#, php-format
+msgid "UCP checkout %1$s for agent %2$s."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:92
+#: includes/checkout/class-handoff-controller.php:102
+msgid "Checkout not found"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:93
+#: includes/checkout/class-handoff-controller.php:103
+msgid "This checkout link is not valid."
+msgstr ""
+
+#. translators: 1: checkout session id, 2: session status.
+#: includes/checkout/class-handoff-controller.php:234
+#, php-format
+msgid "This paid order is linked to UCP checkout %1$s, which is already %2$s. Refund one of the payments."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:268
+msgid "Checkout in progress"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:269
+msgid "This checkout is still being confirmed. If a payment went through, the store will email a receipt."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:307
+#: includes/checkout/class-handoff-controller.php:339
+#: includes/checkout/class-handoff-controller.php:357
+msgid "Checkout unavailable"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:308
+#: includes/checkout/class-handoff-controller.php:358
+msgid "The store checkout could not be prepared. Please try again from the shop."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:340
+msgid "This checkout could not be continued from this request."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:409
+#: includes/checkout/class-handoff-controller.php:413
+msgid "Continue to checkout"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:410
+msgid "Continuing replaces the items currently in your cart with this checkout."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:416
+#: includes/checkout/class-handoff-controller.php:968
+msgid "Return to the shop"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:714
+msgid "This checkout was canceled. Start a new checkout before paying."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:716
+msgid "This checkout was already paid or is being confirmed. Check your email for a receipt before paying again."
+msgstr ""
+
+#. translators: %d: number of items removed from the cart.
+#: includes/checkout/class-handoff-controller.php:834
+#, php-format
+msgid "%d item in this checkout is no longer available and was removed."
+msgid_plural "%d items in this checkout are no longer available and were removed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/checkout/class-handoff-controller.php:872
+msgid "Checkout session expired"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:873
+msgid "This checkout session has expired or is no longer available."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:888
+msgid "Checkout complete"
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:889
+msgid "This checkout is already complete."
+msgstr ""
+
+#: includes/checkout/class-handoff-controller.php:1061
+msgid "The payment hold was released before payment completed."
+msgstr ""
+
+#. translators: %d: maximum Idempotency-Key length in characters.
+#: includes/checkout/class-idempotency-guard.php:95
+#, php-format
+msgid "Idempotency-Key must be %d characters or fewer."
+msgstr ""
+
+#: includes/checkout/class-idempotency-guard.php:120
+msgid "The request could not be recorded for replay protection. Nothing was done; retry shortly."
+msgstr ""
+
+#: includes/checkout/class-idempotency-guard.php:243
+msgid "This Idempotency-Key was already used with a different payload or is still in flight."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:48
+msgid "Buyer email is required."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:58
+msgid "selected_destination_id does not match any shipping destination of this method."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:65
+msgid "A fulfillment address is required for physical items."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:72
+msgid "No shipping methods are available for this destination."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:174
+msgid "This checkout session is canceled."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:194
+msgid "A buyer must review and confirm this checkout on the store before it can be completed."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:249
+msgid "In-band payment is not available for this checkout. Continue on the store to pay."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:262
+msgid "This checkout total could not be confirmed. Review the order on the store before paying."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:276
+msgid "A supported payment instrument is required. Provide one in payment.instruments and try again."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:290
+msgid "The payment could not be completed. Provide a different payment instrument and try again."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:304
+msgid "The payment needs additional buyer authentication. Continue on the store to finish paying."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:319
+msgid "The payment status could not be confirmed. Do not retry; poll Get Checkout or contact the store to confirm this order."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:332
+msgid "The checkout totals changed since they were last shown. Review the updated totals and complete again."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:346
+msgid "The order could not be created. Try again."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:359
+msgid "This checkout is already being completed. Poll Get Checkout for the result."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:372
+msgid "The checkout was changed by another request. Review the current state and try again."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:385
+msgid "This checkout has a payment awaiting buyer action and cannot be canceled here. Continue on the store."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:398
+msgid "This order is above the limit for automated checkout. A buyer must review and confirm it on the store."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:411
+msgid "This checkout was handed off to the store by an agent policy. A buyer must review and confirm it on the store."
+msgstr ""
+
+#: includes/checkout/class-status-lifecycle.php:453
+msgid "This checkout is completed and cannot be changed."
+msgstr ""
+
+#: includes/class-plugin.php:143
+msgid "MuseConnect requires WooCommerce to be installed and active."
+msgstr ""
+
+#. translators: %s: the match text the merchant entered.
+#: includes/class-settings.php:132
+#, php-format
+msgid "Agent rule not saved: \"%s\" is not a valid profile URL or *."
+msgstr ""
+
+#. translators: %s: the match text the merchant entered.
+#: includes/class-settings.php:143
+#, php-format
+msgid "Agent rule \"%s\": a cap of 0 is ignored. Use Block to refuse the agent, or Always hand off to require a human."
+msgstr ""
+
+#: includes/class-settings.php:158
+msgid "Autonomous checkout was not saved. Turn Signature verification to Strict first, then save Autonomous again."
+msgstr ""
+
+#. translators: 1: installed WooCommerce Stripe version, 2: minimum supported version, 3: first unsupported version.
+#: includes/payments/class-stripe-bridge.php:377
+#, php-format
+msgid "WooCommerce Stripe Gateway %1$s is outside the supported range %2$s up to %3$s. Checkout will be handed to a human."
+msgstr ""
+
+#: includes/payments/class-stripe-bridge.php:385
+msgid "WooCommerce Stripe Gateway is active but its version could not be read. Checkout will be handed to a human."
+msgstr ""
+
+#: includes/payments/class-stripe-bridge.php:402
+msgid "The payment gateway registered as stripe is not the WooCommerce Stripe Gateway this bridge supports. Checkout will be handed to a human."
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:46
+#: includes/privacy/class-personal-data.php:60
+#: includes/privacy/class-personal-data.php:161
+msgid "UCP checkout sessions"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:82
+msgid "AI shopping agent checkouts"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:83
+msgid "When an AI shopping agent starts a checkout on this store through the Universal Commerce Protocol, we store the details the agent sends so the purchase can be completed. This can include the buyer name, email address, phone number and shipping or billing address."
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/privacy/class-personal-data.php:86
+#, php-format
+msgid "Finished (completed or canceled) checkout sessions are kept for %d days by default and then deleted. Orders are stored in WooCommerce and follow the store order retention rules; erasing a checkout session does not change the order."
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:89
+msgid "If the merchant enables remote key fetch, the store may contact an HTTPS URL from the request to retrieve the agent's public keys for signature verification. That setting is off by default. Only that public URL is contacted; no buyer data is sent."
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:120
+msgid "Session ID"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:128
+msgid "Name"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:132
+msgid "Email"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:136
+msgid "Phone"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:140
+msgid "Address"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:149
+msgid "Updated (UTC)"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:153
+msgid "Expires (UTC)"
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:162
+msgid "Checkout sessions created for AI shopping agents."
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:234
+msgid "Some UCP checkout sessions for this email are being completed or were changed while erasing, so they were kept. Run the erasure again later."
+msgstr ""
+
+#: includes/privacy/class-personal-data.php:238
+msgid "WooCommerce orders linked to UCP checkout sessions are not changed here. They are handled by the WooCommerce personal data eraser."
+msgstr ""
+
+#. translators: %s: sequence number, empty for the first destination.
+#: includes/privacy/class-personal-data.php:347
+#, php-format
+msgid "Shipping address%s"
+msgstr ""
+
+#. translators: %s: sequence number, empty for the first destination.
+#: includes/privacy/class-personal-data.php:356
+#, php-format
+msgid "Shipping recipient%s"
+msgstr ""
+
+#. translators: %s: sequence number, empty for the first destination.
+#: includes/privacy/class-personal-data.php:366
+#, php-format
+msgid "Shipping email%s"
+msgstr ""
+
+#. translators: %s: sequence number, empty for the first destination.
+#: includes/privacy/class-personal-data.php:376
+#, php-format
+msgid "Shipping phone%s"
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:29
+msgid "A checkout mandate is required."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:36
+msgid "The checkout mandate is malformed."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:43
+msgid "The checkout mandate encoding is invalid."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:48
+msgid "The checkout mandate header is invalid."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:53
+#: includes/security/class-ap2-verifier.php:56
+msgid "The checkout mandate algorithm is not allowed."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:61
+msgid "The checkout mandate does not identify a signing key."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:66
+msgid "The platform profile URL is missing or not HTTPS."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:73
+msgid "The platform profile has no usable signing keys."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:75
+msgid "No platform key matches the mandate kid."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:79
+#: includes/security/class-ap2-verifier.php:84
+#: includes/security/class-ap2-verifier.php:87
+#: includes/security/class-ap2-verifier.php:97
+msgid "The checkout mandate signature is invalid."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:102
+msgid "The checkout mandate payload is invalid."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:109
+msgid "The checkout mandate has expired."
+msgstr ""
+
+#: includes/security/class-ap2-verifier.php:117
+msgid "The checkout mandate is not bound to this checkout."
+msgstr ""

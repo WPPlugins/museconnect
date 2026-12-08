@@ -1,0 +1,64 @@
+.museconnect-warning {
+	max-width: 640px;
+	margin-top: 8px;
+	padding: 8px 12px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+	color: #1d2327;
+}
+
+.museconnect-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	background: #e5e5e5;
+	color: #1d2327;
+}
+
+.museconnect-badge--pass {
+	background: #c6e1c6;
+	color: #2c4700;
+}
+
+.museconnect-badge--warn {
+	background: #f8dda7;
+	color: #94660c;
+}
+
+.museconnect-badge--fail {
+	background: #eba3a3;
+	color: #761919;
+}
+
+.museconnect-status th {
+	width: 220px;
+}
+
+.museconnect-more {
+	max-width: 640px;
+	margin-top: 8px;
+}
+
+.museconnect-more summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.museconnect-more__less,
+.museconnect-more[open] .museconnect-more__more {
+	display: none;
+}
+
+.museconnect-more[open] .museconnect-more__less {
+	display: inline;
+}
+
+.museconnect-more ul {
+	margin: 8px 0 0 20px;
+	list-style: disc;
+}
+
+.museconnect-inline-form {
+	display: inline-block;
+	margin-right: 6px;
+}
